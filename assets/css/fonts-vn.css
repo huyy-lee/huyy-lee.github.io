@@ -1,0 +1,19 @@
+/* Font Unicode tieng Viet day du, luu tren website (khong phu thuoc Google Fonts).
+ * Noto: Copyright Google LLC, SIL Open Font License 1.1.
+ */
+@font-face{font-family:"Noto Sans VN";src:url("../fonts/noto-sans-vn-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans VN";src:url("../fonts/noto-sans-vn-medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans VN";src:url("../fonts/noto-sans-vn-bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans VN";src:url("../fonts/noto-sans-vn-black.woff2") format("woff2");font-weight:900;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans Condensed VN";src:url("../fonts/noto-sans-condensed-vn-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans Condensed VN";src:url("../fonts/noto-sans-condensed-vn-bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Sans Condensed VN";src:url("../fonts/noto-sans-condensed-vn-black.woff2") format("woff2");font-weight:900;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Serif VN";src:url("../fonts/noto-serif-vn-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Serif VN";src:url("../fonts/noto-serif-vn-bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Noto Serif VN";src:url("../fonts/noto-serif-vn-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap;}
+
+:root { font-synthesis: weight style; }
+html { text-rendering: optimizeLegibility; }
+body, input, button, textarea, select { font-family: "Noto Sans VN", sans-serif; }
+/* Dấu tiếng Việt cao hơn các ký tự Latin: tránh cắt dấu ở tiêu đề. */
+h1, h2, h3, h4, .brand, .section-title { overflow-wrap: normal; }

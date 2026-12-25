@@ -1,0 +1,141 @@
+:root{--paper:#fbfaf6;--text:#201f1c;--soft:#645f59;--line:#dcd8d0;--red:#bd222b;--size:21px;--serif:"Noto Serif VN",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body,h1,h2,h3,h4,p,figure,blockquote{margin:0}
+body{background:var(--paper);color:var(--text);font:16px/1.55 "Noto Sans VN",sans-serif}
+a,button{color:inherit;text-decoration:none}
+button{font:inherit;background:none;cursor:pointer;border:none;padding:0}
+:focus-visible{outline:3px solid #2876b5;outline-offset:4px}
+button:hover,a:hover{color:var(--red)}
+.frame{width:min(1250px,90%);margin:auto}
+.top{position:sticky;top:0;z-index:8;background:#fbfaf6f2;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.top .frame,.start,.credit,.top a,.label,.toc-title,aside footer,.end div{display:flex;align-items:center}
+.top .frame{min-height:65px;gap:10px;font-size:14px;font-weight:bold}
+.brand{font:900 italic 23px "Noto Sans VN";letter-spacing:-1px}
+.brand:before{content:"";display:inline-block;width:27px;height:18px;background:repeating-linear-gradient(90deg,var(--red) 0 6px,transparent 6px 9px);margin-right:10px;transform:skewX(-24deg)}
+.top .spacer{flex:1}
+.portfolio{margin-right:16px}
+.top button,#resume,.switch button{border:1px solid var(--line);padding:8px 12px;border-radius:5px}
+.top #open,.start a{background:var(--text);color:white}
+.top #open:hover,.start a:hover{background:var(--red)}
+#percent{font:700 13px monospace;min-width:4ch;text-align:right}
+#progress{height:3px;position:absolute;bottom:-1px;width:100%;transform:scaleX(0);background:var(--red);transform-origin:left}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:5%;align-items:center;padding-block:clamp(50px,6vw,98px);border-bottom:1px solid var(--text)}
+.label,.cover-photo figcaption,.toc-title{font:700 12px/1.5 "Noto Sans VN",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}
+.label{gap:12px}
+.label i{display:inline-block;width:54px;height:1px;background:currentColor}
+h1{font:500 clamp(50px,5.8vw,83px)/1.03 var(--serif);letter-spacing:-.05em;margin:25px 0}
+h1 em{color:var(--red)}
+.lead{font:clamp(19px,1.65vw,22px)/1.55 var(--serif);max-width:49ch}
+.credit{flex-wrap:wrap;font-size:13px;color:var(--soft);margin:22px 0 30px;gap:10px}
+.credit span{height:4px;width:4px;border-radius:50%;background:var(--red)}
+.start{gap:12px;flex-wrap:wrap;font-size:14px;font-weight:700}
+.start a,#resume{padding:14px 20px;border-radius:5px}
+.cover-photo{position:relative}
+.cover-photo:before{content:"";position:absolute;width:13%;height:11px;background:repeating-linear-gradient(110deg,#d62328 0 9px,transparent 9px 13px);top:-5px;left:7%;transform:skewX(-12deg)}
+.cover-photo img,.picture img{display:block;width:100%;height:auto;object-fit:cover}
+.cover-photo img{aspect-ratio:1}
+.cover-photo figcaption{display:flex;justify-content:space-between;gap:8px;margin-top:12px;color:#625c54;font-size:10px}
+.layout{display:grid;grid-template-columns:22% minmax(0,690px) 1fr;gap:6%;align-items:start;padding-top:60px}
+aside{position:sticky;top:91px;max-height:calc(100dvh - 112px);overflow:auto;scrollbar-width:thin}
+.toc-title,aside footer,.end div{justify-content:space-between}
+.toc-title{padding:0 6px 12px;border-bottom:1px solid var(--text)}
+#close{display:none;font-size:28px}
+nav a{display:flex;align-items:baseline;gap:13px;line-height:1.34;font-size:14px;color:#57534e;padding:10px 6px;border-bottom:1px solid var(--line)}
+nav a span{font:12px monospace;color:#857a70}
+nav a[aria-current],nav a[aria-current] span{font-weight:700;color:var(--red)}
+aside footer{padding:18px 6px 2px;font-size:13px;font-weight:600}
+.chapter{margin-bottom:88px;position:relative}
+.chapter+.chapter{padding-top:34px;border-top:1px solid #222;scroll-margin-top:0}
+.chapter .label small{font:13px "Noto Sans VN";letter-spacing:0;color:var(--soft);margin-left:auto;white-space:nowrap;text-transform:none}
+h2{font:500 clamp(38px,4.4vw,60px)/1.12 var(--serif);letter-spacing:-.035em;margin:18px 0 36px;text-wrap:balance}
+.chapter>p{font:var(--size)/1.79 var(--serif);margin:0 0 1.18em;hanging-punctuation:first}
+.chapter header+p:first-letter{float:left;font-size:3.75em;line-height:.86;color:var(--red);margin:8px 9px 0 0}
+h3{font:700 1.23em/1.35 "Noto Sans VN";letter-spacing:-.025em;margin:2.1em 0 .88em}
+.chapter{font-size:var(--size)}
+.picture,.data,blockquote{margin:46px 0}
+.picture.broad,.picture.pair{margin-inline:-5%}
+.picture.narrow{margin-inline:auto;max-width:565px}
+.pair>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+figcaption{margin-top:12px;font:14px/1.55 "Noto Sans VN";color:var(--soft)}
+.picture figcaption{border-left:2px solid var(--red);padding-left:12px}
+blockquote{font:italic 1.7em/1.32 var(--serif);letter-spacing:-.02em;color:var(--red);border-block:1px solid var(--line);padding:1em 0;text-wrap:balance}
+.data{padding:clamp(18px,4vw,32px);background:#f0eee8;border-top:3px solid var(--red);font-size:16px}
+.data svg{margin-top:20px;width:100%}
+.digits,.switch,.stub{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.digits,.stub{justify-content:space-between;margin:20px 0}
+.digits div{font-size:14px;color:var(--soft)}
+.digits b{display:block;font:italic 800 clamp(25px,4vw,43px) "Noto Sans VN";letter-spacing:-.055em;color:var(--text)}
+h4{font-size:24px;line-height:1.25;margin:16px 0}
+.stub{background:var(--paper);border:1px solid var(--line);padding:18px}
+.stub span{font-weight:bold;font-size:12px;letter-spacing:.12em}
+.stub b{color:var(--red)}
+.switch{margin:22px 0 12px;gap:7px}
+.switch button{background:white;font-size:14px;font-weight:600}
+.switch button[aria-pressed=true]{color:white;background:var(--text)}
+.data input{width:100%;accent-color:var(--red);margin:16px 0;cursor:pointer}
+#ranks{padding:0;list-style-position:inside}
+#ranks li{padding:9px 6px 12px;position:relative;line-height:1.5}
+#ranks b{float:right;font-variant-numeric:tabular-nums}
+#ranks li:after{content:'';height:4px;position:absolute;bottom:0;left:0;width:var(--score);background:var(--red)}
+.data details{margin-top:12px;font-size:14px}
+summary{font-weight:bold;cursor:pointer}
+.data details p{margin-top:8px}
+.end{padding-bottom:70px;font:15px/1.6 "Noto Sans VN";color:#57534e}
+.end div{border-block:1px solid var(--line);padding:20px 0;margin:30px 0;gap:10px;flex-wrap:wrap}
+.end a{font-weight:bold;color:var(--red)}
+.flag{display:block;width:72px;height:24px;background:repeating-conic-gradient(var(--text) 0 25%,transparent 25% 50%) 0 0 / 16px 16px;margin-bottom:22px}
+@media(max-width:1020px){
+ .frame{width:92%}.layout{grid-template-columns:25% minmax(0,1fr);gap:5%}
+ .picture.broad,.picture.pair{margin-inline:0}
+ .hero{gap:4%}.lead{font-size:19px}.credit{font-size:12px}
+}
+@media(max-width:850px){
+ .layout{display:block;max-width:680px;padding-top:46px}
+ aside{display:none;position:fixed;inset:0 0 0 auto;background:var(--paper);width:min(90vw,367px);z-index:12;padding:20px;max-height:100dvh}
+ aside.active{display:block}
+ body:has(aside.active){overflow:hidden}
+ #close{display:block}#shade{position:fixed;inset:0;background:#0c101797;z-index:10}
+ .hero{grid-template-columns:1fr;gap:32px;max-width:680px}
+ h1{font-size:clamp(43px,9.6vw,72px)}
+ .cover-photo img{aspect-ratio:1.35;object-position:center 39%}
+ .cover-text{max-width:600px}
+ .portfolio{display:none!important}
+}
+@media(max-width:540px){
+ :root{--size:19px}
+ .frame{width:90%}.brand{font-size:18px}.brand:before{width:16px;height:14px;margin-right:6px}
+ .top .frame{min-height:56px;font-size:12px;gap:5px}
+ .top button{padding:8px 7px}#percent{font-size:11px}
+ .label{font-size:10px;gap:8px}.hero{padding-block:37px 34px}
+ h1{margin:20px 0;font-size:11.2vw}
+ .credit{gap:7px;font-size:11px;margin:18px 0}.start a,#resume{padding:11px 14px;font-size:13px}
+ .cover-photo figcaption{font-size:9px}.chapter{margin-bottom:54px}
+ h2{font-size:37px;margin-bottom:23px}
+ .chapter>p{line-height:1.7}
+ blockquote{font-size:1.45em}
+ .data,.picture,blockquote{margin-block:30px}
+ .data{font-size:15px;padding:16px}.digits{gap:8px}.digits div{font-size:12px}
+ figcaption{font-size:13px}
+}
+@media(max-width:350px){#percent{display:none}.brand{font-size:16px}.top button{padding:7px 6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ body{background:#fff}body .frame{width:100%;display:block}
+ .top,aside,.start,button,#shade,.end a,.cover-photo,#mix{display:none!important}
+ h1,h2{font-size:30pt}h3,header{break-after:avoid}.chapter>p{font-size:12pt;line-height:1.48}
+ .picture,.data,blockquote{margin:16px 0!important;break-inside:avoid}
+ .picture img{max-height:390px;object-fit:contain}.chapter{margin-bottom:20px}
+}
+@media(min-width:851px){
+ .layout.alone{display:block;max-width:690px}
+ .alone aside{display:none}
+}
+
+@media print{body .layout aside,body .hero .start,body .cover-photo{display:none!important}}
+
+/* Noto Serif VN: can dau cac dau sac, huyen, hoi, nga, nang o moi co chu. */
+h1{line-height:1.18;letter-spacing:-.025em}
+h2{line-height:1.24;letter-spacing:-.02em}
+.chapter>p{hyphens:none;overflow-wrap:break-word}
+@media print{body{font-family:"Noto Sans VN",sans-serif}.chapter>p{font-family:"Noto Serif VN",serif}}

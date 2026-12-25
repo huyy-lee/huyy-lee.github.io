@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+  <link rel="stylesheet" href="./assets/css/fonts-vn.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gia đình Xuân Lai</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <meta name="theme-color" content="#f9f8f4" />
+    <meta name="description" content="Gia đình Xuân Lai, Gia Bình, Bắc Ninh. Album gia đình, chuyên đề ảnh và portfolio F1 của Lê Văn Huy." />
+    <link rel="stylesheet" href="./assets/css/xuan-lai.css" />
+  </head>
+  <body id="top" class="edition">
+    <script>try{if(localStorage.getItem('xl:classic')==='yes')document.body.classList.remove('edition')}catch(e){}</script>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">Xuân Lai</a>
+        <button type="button" aria-controls="nav" aria-expanded="false"
+          class="menu-toggle"
+          aria-label="Mở danh mục">&#9776;</button>
+        <nav id="nav" class="nav">
+          <ul class="nav-list">
+            <li><a href="#about">Gia Đình</a></li>
+            <li><a href="#ages">Tuổi Tác</a></li>
+            <li><a href="#assets">Tài Sản</a></li>
+            <li><a href="#children">Con Cái</a></li>
+            <li class="has-sub">
+              <a href="#members">Thành Viên</a>
+              <ul class="subnav">
+                <li><a href="#dung">Dũng</a></li>
+                <li><a href="#hien">Hiến</a></li>
+                <li><a href="#nhung">Nhung</a></li>
+                <li><a href="#hoa">Hoa</a></li>
+                <li><a href="#cuc">Cúc</a></li>
+                <li><a href="#huy">Huy</a></li>
+              </ul>
+            </li>
+            <li class="extra"><a href="bai-bao.html">Bài dài</a></li>
+            <li class="extra"><a class="profile-btn" href="portfolio.html">Portfolio F1 ↗</a></li>
+          </ul>
+        </nav>
+        <button class="classic" id="classic" type="button">Giao diện gốc</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="Gia đình Xuân Lai">
+      <div class="hero-bg" role="img" aria-label="Bốn người trong vườn"></div>
+      <div class="slides modern">
+        <button type="button" aria-label="Ảnh trước" data-slide="-1">←</button>
+        <span id="photo-index" aria-live="polite">01 / 05</span>
+        <button type="button" aria-label="Ảnh tiếp" data-slide="1">→</button>
+      </div>
+      <div class="hero-text">
+        <div class="stamp modern">GIA ĐÌNH <i></i> BẮC NINH</div>
+        <h1>Xuân <span>Lai</span></h1>
+        <p>Gia Bình - Bắc Ninh</p>
+        <a href="#members" class="modern discover">Gặp cả nhà <b>↓</b></a>
+      </div>
+    </section>
+
+    <main id="content">
+      <aside class="feature">
+        <div class="container">
+          <a href="bai-bao.html" class="longread"><img src="assets/img/5.jpg" alt="" />
+          <div><small>CHUYÊN ĐỀ 01 &nbsp; / &nbsp; 13 CHƯƠNG &nbsp; · &nbsp; 60 PHÚT ĐỌC</small>
+          <strong>Người quay lưng trong album nhà mình</strong></div><span>Đọc bài dài <b>↗</b></span></a>
+          <a href="portfolio.html" class="driver"><i>01</i><span>Lê Văn Huy<small>PORTFOLIO F1 ↗</small></span></a>
+        </div>
+      </aside>
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">Gia đình</h2>
+          <p class="section-sub">MÁI ẤM XUÂN LAI</p>
+          <p class="section-lead">
+            Gia đình là nơi bắt đầu của mọi yêu thương. Dù cuộc sống có bận rộn,
+            bon chen đến đâu, chỉ cần trở về nhà, ta lại cảm thấy bình yên...
+          </p>
+
+          <div id="members" class="grid grid-3 gap-24 mt-32">
+            <article class="card center" id="hoa" style="--person:#c64559;" data-no="01">
+              <img class="avatar" src="./assets/img/2.jpg" alt="Lê Cúc Hoa" />
+              <h3 class="name">Lê Cúc Hoa</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Lê Cúc Hoa"></button>
+            </article>
+
+            <article class="card center" id="nhung" style="--person:#d43c21;" data-no="02">
+              <img class="avatar" src="./assets/img/3.jpg" alt="Lê Thị Nhung" />
+              <h3 class="name">Lê Thị Nhung</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Lê Thị Nhung"></button>
+            </article>
+
+            <article class="card center" id="cuc" style="--person:#2262a2;" data-no="03">
+              <img class="avatar" src="./assets/img/4.jpg" alt="Lê Thanh Cúc" />
+              <h3 class="name">Lê Thanh Cúc</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Lê Thanh Cúc"></button>
+            </article>
+
+            <article class="card center" id="hien" style="--person:#077c56;" data-no="04">
+              <img
+                class="avatar"
+                src="./assets/img/6.jpg"
+                alt="Nguyễn Thị Hiến"
+              />
+              <h3 class="name">Nguyễn Thị Hiến</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Nguyễn Thị Hiến"></button>
+            </article>
+            <article class="card center" id="huy" style="--person:#d42330;" data-no="05">
+              <img class="avatar" src="./assets/img/5.jpg" alt="Lê Văn Huy" />
+              <h3 class="name">Lê Văn Huy</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Lê Văn Huy"></button>
+            </article>
+            <article class="card center" id="dung" style="--person:#614693;" data-no="06">
+              <img class="avatar" src="./assets/img/7.jpg" alt="Lê Văn Dũng" />
+              <h3 class="name">Lê Văn Dũng</h3><button type="button" class="zoom" aria-label="Phóng to ảnh Lê Văn Dũng"></button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="huy-info container" aria-label="Thông tin của Huy">
+        <h2><small>HỒ SƠ CÁ NHÂN</small>Lê Văn Huy</h2>
+        <div id="ages"><small>Tuổi tác</small><b>21 tuổi</b></div>
+        <div><small>Học vấn</small><b>UNETI</b></div>
+        <div id="assets"><small>Tài sản tự ước tính</small><b>Khoảng 1 tỷ đồng</b></div>
+        <a href="portfolio.html">Xem portfolio F1 ↗</a>
+      </section>
+      <section class="section section-dark" id="nhung-vy">
+        <div class="container">
+          <h2 class="section-title text-white">Nhung Vy</h2>
+          <p class="section-sub text-white">YÊU VẺ ĐẸP</p>
+
+          <ul class="ticket-list">
+            <li>Chuyên gia phun xăm <span class="pill">Uy Tín</span></li>
+            <li>Điều Trị Mụn, Nám <span class="pill">Đảm Bảo</span></li>
+            <li>Phục Hồi Da Yếu, Mỏng <span class="pill">Chất Lượng</span></li>
+          </ul>
+
+          <div id="children"><h3>Con cái &amp; những chuyến đi</h3></div>
+          <div class="grid grid-3 gap-24 mt-24">
+            <article class="place">
+              <img loading="lazy" class="place-img" src="./assets/img/11.jpg" alt="Nghệ An" />
+              <div class="place-body">
+                <h3>Nghệ An</h3>
+                <p class="muted">27 tháng 11 năm 2016</p>
+                <p>Chào mừng bạn đến với Nghệ An</p>
+              </div>
+            </article>
+
+            <article class="place">
+              <img loading="lazy" class="place-img" src="./assets/img/10.jpg" alt="Xuân Lai" />
+              <div class="place-body">
+                <h3>Nghệ An</h3>
+                <p class="muted">27 tháng 11 năm 2016</p>
+                <p>Chào mừng bạn đến với Xuân Lai</p>
+              </div>
+            </article>
+
+            <article class="place">
+              <img loading="lazy" class="place-img" src="./assets/img/9.jpg" alt="Nghệ An" />
+              <div class="place-body">
+                <h3>Nghệ An</h3>
+                <p class="muted">27 tháng 11 năm 2016</p>
+                <p>Chào mừng bạn đến với Nghệ An</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <h2 class="section-title">HOA SPA</h2>
+          <p class="section-sub">NAIL MI</p>
+
+          <div class="grid grid-2 gap-24 mt-32 align-start">
+            <div class="stack gap-8 contact-info">
+              <p><b>Thống Nhất</b></p>
+              <p><i class="fa-solid fa-phone"></i> Điện thoại: <a href="tel:0961899826">0961.899.826</a></p>
+              <p>
+                <i class="fa-solid fa-envelope"></i> Email:
+                <a href="mailto:nguyenthihien7021968@gmail.com">nguyenthihien7021968@gmail.com</a>
+              </p>
+            </div>
+
+            <form id="contact-form" class="card form">
+              <div class="grid grid-2 gap-12">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Name" aria-label="Họ và tên" required
+                  class="input"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email" aria-label="Địa chỉ email" required
+                  class="input"
+                />
+              </div>
+
+              <input
+                type="text"
+                name="message"
+                placeholder="Message" aria-label="Lời nhắn" required
+                class="input mt-12"
+              />
+              <button type="submit" class="btn mt-12">GỬI LỜI NHẮN</button>
+              <p id="mail-status" class="mt-12" role="status"></p>
+              <a id="mail-backup" hidden>Mở ứng dụng email ↗</a>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pb-0">
+        <div class="container">
+          <figure class="map">
+            <img loading="lazy" src="./assets/img/12.jpg" alt="Gia Bình Bắc Ninh." />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          Liên Hệ:
+          <a href="https://www.tiktok.com/@giadinhhoangcuc"
+            >Hoàng Cúc Official</a
+          >
+        </p>
+        <a class="social" aria-label="Hoàng Cúc Official trên TikTok" href="https://www.tiktok.com/@giadinhhoangcuc">
+          
+          <i class="fa-brands fa-tiktok"></i>
+          
+        </a>
+      </div>
+    </footer>
+    <dialog id="album" aria-label="Ảnh gia đình"><button id="close" aria-label="Đóng ảnh">×</button>
+      <img alt="" id="big-photo" /><div><button data-by="-1" aria-label="Ảnh trước">←</button><strong id="caption" aria-live="polite"></strong><button data-by="1" aria-label="Ảnh sau">→</button></div>
+    </dialog>
+    <script async src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./assets/family.js"></script>
+  </body>
+</html>

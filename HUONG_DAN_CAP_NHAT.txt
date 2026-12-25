@@ -1,0 +1,20 @@
+XUÂN LAI — BẢN SỬA TOÀN BỘ FONT TIẾNG VIỆT CÓ DẤU
+
+HƯỚNG DẪN CẬP NHẬT GITHUB PAGES
+1. Giải nén tệp ZIP.
+2. Mở thư mục huyy-lee.github.io-main trong ZIP.
+3. Đưa TOÀN BỘ NỘI DUNG bên trong thư mục này vào THƯ MỤC GỐC của repository GitHub Pages. Không tải nguyên thư mục huyy-lee.github.io-main vào trong repository vì index.html phải nằm ngay thư mục gốc.
+4. Giữ nguyên các thư mục assets/css, assets/fonts, assets/img và các tệp JavaScript.
+5. Sau khi GitHub Pages cập nhật, nhấn Ctrl + F5 hoặc Ctrl + Shift + R để tải lại font mới.
+
+ĐÃ THỰC HIỆN
+- Tích hợp font Noto Sans VN, Noto Sans Condensed VN, Noto Serif VN hỗ trợ đầy đủ dấu tiếng Việt.
+- Tự lưu trữ font trong website, không phụ thuộc Google Fonts.
+- Chuẩn hóa font cả trang gia đình, portfolio F1, bài báo dài và giao diện gốc.
+- Chuyển các nhãn hiển thị phổ biến sang tiếng Việt có dấu, giữ nguyên tên riêng và tên công nghệ.
+- Điều chỉnh chiều cao dòng ở các tiêu đề để tránh cắt dấu.
+- Giữ nguyên ảnh, nội dung bài dài, trang, đường dẫn và chức năng.
+- Đã kiểm tra giao diện trên màn hình desktop và điện thoại.
+
+LƯU Ý
+Biểu tượng Font Awesome và biểu mẫu EmailJS vẫn dùng dịch vụ bên ngoài như bản gốc. Vì vậy, khi không có mạng, một số biểu tượng hoặc tính năng gửi email có thể không hoạt động. Riêng font tiếng Việt đã có sẵn trong gói và vẫn hiển thị khi không có Internet.
